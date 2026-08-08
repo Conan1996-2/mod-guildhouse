@@ -5,6 +5,7 @@ CREATE TABLE IF NOT EXISTS `guild_house_spawns` (
   `posY` float NOT NULL DEFAULT '0',
   `posZ` float NOT NULL DEFAULT '0',
   `orientation` float NOT NULL DEFAULT '0',
+  `waypoint` varchar(100) DEFAULT '',
   `comment` varchar(500) DEFAULT '0',
   PRIMARY KEY (`id`),
   UNIQUE KEY `entry` (`entry`)
